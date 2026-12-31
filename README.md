@@ -1,5 +1,5 @@
 # Anas-Abdelraouf
-**Data Analyst | AI Engineering Learner and Developer | Founding [Biosol](biosol-mvp.vercel.app)**
+**Data Analyst | AI Engineering Learner and Developer | Founder, [Biosol](biosol-mvp.vercel.app)**
 ## Tools
 * **Python with NumPy, Pandas, Matplotlib, Seaborn, and Streamlit** 
 * **SQL with SQLite**
